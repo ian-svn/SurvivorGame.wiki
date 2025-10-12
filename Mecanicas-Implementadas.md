@@ -1,4 +1,4 @@
-** Mecanicas Implementadas
+## Mecanicas Implementadas
 
 🎮 Mecánicas Implementadas
 👤 Jugador (Jugador)
