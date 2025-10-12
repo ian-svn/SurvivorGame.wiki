@@ -1,4 +1,4 @@
-## 🚧 Desafíos Encontrados y Soluciones
+## Desafíos Encontrados y Soluciones
 
 | Desafío | Descripción | Solución |
 |----------|--------------|-----------|
