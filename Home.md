@@ -1,7 +1,7 @@
 # SurvivorGame
 
 **Juego de supervivencia cooperativo en red inspirado en títulos como Don’t Starve Together y The Legend of Zelda.**  
-Desarrollado en Java usando LibGDX 1.13.1.3 y Amazon Corretto 23.
+Desarrollado en Java usando LibGDX 1.13.1.3 y Amazon Corretto 17.
 
 ## 📌 Contenido
 
